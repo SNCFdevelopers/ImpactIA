@@ -5,7 +5,7 @@
 ## Introduction
 
 Impact’IA is a LLM environmental footprint calculator and a detailed methodology document, to help companies assess their IT environmental impact. It is the result of one year.man of research to gather academic work on this topic. 
-It enables you, for 30 standard Gen AI models from Google, Anthopic, OpenAI and Mistral :
+It enables you, for 50 standard Gen AI models from Google, Anthopic, OpenAI and Mistral :
 -	To compute GHG emissions, water usage, electricity consumption;
 -	To visualize and understand the impact, from a component life cycle point of view;
 -	To compare your results with 'similar models';
